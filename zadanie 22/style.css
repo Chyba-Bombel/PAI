@@ -23,7 +23,7 @@
     grid-area: header;
 }
 #header2{
-    height: 20%;
+    height: 40%;
     background-color: lightgray;
     grid-area: header2;
 }
@@ -44,7 +44,7 @@ nav{
     grid-area: nav;
 }
 article{
-    height:70%;
+    height:90%;
     background-color: lightgrey;
     grid-area: article;
 
