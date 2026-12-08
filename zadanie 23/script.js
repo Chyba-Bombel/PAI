@@ -18,6 +18,6 @@ function dodaj() {
     })
     document.getElementById('zadanie').value = "";
     span.addEventListener('click', function(){
-        span.style.textDecoration = 'line-through';
+        span.classList.toggle("przekresl");
     })
 }
